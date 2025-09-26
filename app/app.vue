@@ -1,6 +1,30 @@
+
+
 <template>
+   
   <div>
-    <NuxtRouteAnnouncer />
-    <NuxtWelcome />
+
+  
+    <loading />
+    <NuxtLayout>
+
+   
+      
+      
+      <NuxtPage />
+    </NuxtLayout>
+
+    
   </div>
+
+  
+
+  
 </template>
+
+
+<script setup>
+import Loading from '~/components/loading.vue'
+</script>
+
+
